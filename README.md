@@ -1,8 +1,8 @@
 # 🧠 Diabetic Retinopathy Detection & Classification Using Deep Learning
 
-\<p align="center">   \*\*An AI-powered computer vision project for automated detection and severity classification of Diabetic Retinopathy from retinal fundus images.\*\* \</p>
+  \*\*An AI-powered computer vision project for automated detection and severity classification of Diabetic Retinopathy from retinal fundus images.\*\* \</p>
 
-\<p align="center">   ![Python]\([https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python))   ![PyTorch]\([https://img.shields.io/badge/Framework-PyTorch-orange?logo=pytorch](https://img.shields.io/badge/Framework-PyTorch-orange?logo=pytorch))   ![Deep Learning]\([https://img.shields.io/badge/Domain-Deep%20Learning-purple](https://img.shields.io/badge/Domain-Deep%20Learning-purple))   ![Computer Vision]\([https://img.shields.io/badge/Field-Computer%20Vision-green](https://img.shields.io/badge/Field-Computer%20Vision-green)) \</p>
+![Python]\([https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python))   ![PyTorch]\([https://img.shields.io/badge/Framework-PyTorch-orange?logo=pytorch](https://img.shields.io/badge/Framework-PyTorch-orange?logo=pytorch))   ![Deep Learning]\([https://img.shields.io/badge/Domain-Deep%20Learning-purple](https://img.shields.io/badge/Domain-Deep%20Learning-purple))   ![Computer Vision]\([https://img.shields.io/badge/Field-Computer%20Vision-green](https://img.shields.io/badge/Field-Computer%20Vision-green)) \</p>
 
 ## 📌 Project Overview
 
@@ -257,8 +257,3 @@ This project is developed for educational and research purposes. It is not a cli
 Computer Engineering Graduate | Application Developer | AI & Software Engineering Enthusiast
 
 - GitHub: [https://github.com/pranav-190980](https://github.com/pranav-190980)
-- LinkedIn: Add your LinkedIn profile URL
-
----
-
-⭐ If you find this project interesting, feel free to star the repository!
