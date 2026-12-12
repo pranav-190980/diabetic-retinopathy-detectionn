@@ -1,9 +1,11 @@
 # 🧠 Diabetic Retinopathy Detection & Classification Using Deep Learning
 
-  \*\*An AI-powered computer vision project for automated detection and severity classification of Diabetic Retinopathy from retinal fundus images.\*\* \</p>
+  \*\*An AI-powered computer vision project for automated detection and severity classification of Diabetic Retinopathy from retinal fundus images.\*\* \
 
-![Python]\([https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python))   ![PyTorch]\([https://img.shields.io/badge/Framework-PyTorch-orange?logo=pytorch](https://img.shields.io/badge/Framework-PyTorch-orange?logo=pytorch))   ![Deep Learning]\([https://img.shields.io/badge/Domain-Deep%20Learning-purple](https://img.shields.io/badge/Domain-Deep%20Learning-purple))   ![Computer Vision]\([https://img.shields.io/badge/Field-Computer%20Vision-green](https://img.shields.io/badge/Field-Computer%20Vision-green)) \</p>
-
+![Python]\([https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python))   
+![PyTorch]\([https://img.shields.io/badge/Framework-PyTorch-orange?logo=pytorch](https://img.shields.io/badge/Framework-PyTorch-orange?logo=pytorch))   
+![Deep Learning]\([https://img.shields.io/badge/Domain-Deep%20Learning-purple](https://img.shields.io/badge/Domain-Deep%20Learning-purple))   
+![Computer Vision]\([https://img.shields.io/badge/Field-Computer%20Vision-green](https://img.shields.io/badge/Field-Computer%20Vision-green)) 
 ## 📌 Project Overview
 
 Diabetic Retinopathy (DR) is a diabetes-related eye disease that can lead to vision impairment and blindness if not identified at an early stage. Manual examination of retinal fundus images requires specialized expertise and can be time-consuming.
